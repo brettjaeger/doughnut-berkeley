@@ -1,0 +1,21 @@
+# PDFs are large — download them using sources/INDEX.md URLs
+sources/*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+
+# Editor
+*.swp
+*.swo
+*~
+
+# Loose working files at repo root (large PDFs, screenshots)
+/*.pdf
+/Screenshot*.png
+
+# Sibling project with its own git history
+/ca-doughnut/
