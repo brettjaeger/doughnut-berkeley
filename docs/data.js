@@ -1,27 +1,27 @@
-// Doughnut Economics portrait: City of Oakland, California
+// Doughnut Economics portrait: City of Berkeley, California
 // Level scale: <= 0 inside the safe and just space, 1..150 shortfall or overshoot, "NaN" unknown
 
 const JURISDICTIONS = {
-    "city_oakland": {
-        "name": "City of Oakland",
-        "population": "~440,830 (2025)",
-        "description": "East Bay city and port on San Francisco Bay, with hills, flatlands and a diverse population, facing deep income, housing and environmental inequities.",
+    "city_berkeley": {
+        "name": "City of Berkeley",
+        "population": "~121,919 (2025)",
+        "description": "East Bay university city on San Francisco Bay, home to UC Berkeley, with high education and clean power but steep housing costs, wide income gaps and freeway air pollution in West Berkeley.",
         "ecological": [
             {
                 "name": "climate change",
-                "level": 143,
-                "indicator": "Per capita local (in-boundary) GHG emissions",
-                "value": "6.07 t CO2e/person (2,627,604 t total)",
-                "year": 2019,
+                "level": 46,
+                "indicator": "Per capita community-wide GHG emissions",
+                "value": "3.64 t CO2e/person (432,806 t total)",
+                "year": 2023,
                 "target": "2.5 t CO2e/person",
-                "context": "2,627,604 t CO2e divided by the 2019 ACS population of 433,044. Transportation is 64% of emissions and buildings and energy 27%. Emissions were 21% below 2005, so the city missed its 2020 goal of 36%; the plan targets 56% below 2005 by 2030. This is the latest city inventory published.",
-                "source": "City of Oakland 2019 Greenhouse Gas Inventory (infographic, published 2022)",
-                "sourceUrl": "https://www.oaklandca.gov/files/assets/city/v/1/public-works/documents/sustainability/oakland-2019-greenhouse-gas-inventory.pdf",
-                "screenshot": "img/city_oakland_climate.png",
+                "context": "432,806 t CO2e divided by the 2023 ACS population of 118,962. Transportation is 58% of emissions and buildings 39%. Emissions are 41% below 2000 even with 16% population growth. UC Berkeley and Berkeley Lab are outside the city inventory.",
+                "source": "City of Berkeley, Climate Action Plan and Resilience Update, April 15, 2025 (Attachment 1: 2022 and 2023 GHG inventory)",
+                "sourceUrl": "https://berkeleyca.gov/sites/default/files/documents/2025-04-15%20Item%2023%20Climate%20Action%20Plan%20and%20Resilience%20Update_0.pdf",
+                "screenshot": "img/city_berkeley_climate.png",
                 "actions": [
-                    "Shift short car trips to transit, walking or cycling (bikeeastbay.org)",
-                    "Replace gas appliances with electric ones, with help from BayREN",
-                    "Follow progress on the 2030 Equitable Climate Action Plan"
+                    "Shift short car trips to walking, cycling or AC Transit (bikeeastbay.org)",
+                    "Replace gas appliances with electric ones, with help from BayREN (bayren.org)",
+                    "Follow Berkeley's Climate Action Plan updates to City Council"
                 ]
             },
             {
@@ -31,7 +31,7 @@ const JURISDICTIONS = {
                 "value": "No city-level measurement available",
                 "year": null,
                 "target": "Aragonite saturation of 3.0 or higher",
-                "context": "Oakland borders San Francisco Bay, but no city-scale aragonite saturation measurement was found. Acidification is monitored, if at all, at bay or coastal scale and is driven by global CO2.",
+                "context": "Berkeley's waterfront faces San Francisco Bay, but no city-scale aragonite saturation measurement was found. Acidification is monitored, if at all, at bay or coastal scale and is driven by global CO2.",
                 "source": "No city-level source identified",
                 "sourceUrl": "",
                 "screenshot": null,
@@ -44,16 +44,16 @@ const JURISDICTIONS = {
                 "name": "chemical pollution",
                 "level": -50,
                 "indicator": "Toxic chemical releases reported to EPA TRI, per resident",
-                "value": "0.0007 lb/person (318 lb from 4 facilities)",
+                "value": "0.0006 lb/person (74 lb from 1 facility)",
                 "year": 2024,
                 "target": "1 lb/person or less",
-                "context": "Only larger facilities in covered sectors report to TRI. It excludes vehicle, port, rail and small-business pollution and legacy soil contamination, so a good score here does not mean West or East Oakland are free of toxic exposure.",
+                "context": "One Berkeley facility reported to TRI in 2024: Electro-Coatings of California, which sent 74 lb of lead compounds off-site for disposal and reported no on-site releases. TRI only covers larger facilities in covered sectors and excludes freeway, rail and small-business pollution and legacy soil contamination in West Berkeley.",
                 "source": "EPA Toxics Release Inventory, 2024 basic data file for California",
                 "sourceUrl": "https://data.epa.gov/efservice/downloads/tri/mv_tri_basic_download/2024_CA/csv",
                 "screenshot": null,
                 "actions": [
                     "Take paint, batteries and chemicals to household hazardous waste sites (stopwaste.org)",
-                    "Support community monitoring by West Oakland Environmental Indicators Project (woeip.org)"
+                    "Report illegal dumping and spills to Berkeley 311"
                 ]
             },
             {
@@ -63,7 +63,7 @@ const JURISDICTIONS = {
                 "value": "No city-level measurement available",
                 "year": null,
                 "target": "Nitrate-N of 5 mg/L or less in groundwater",
-                "context": "Oakland's tap water comes mainly from the Mokelumne River, and nitrate is not listed among detected contaminants in EBMUD's 2025 report, which says little about local nutrient pollution. The relevant pressure is wastewater and runoff to San Francisco Bay, for which no Oakland-only load was found.",
+                "context": "Berkeley's tap water comes mainly from the Mokelumne River through EBMUD, and nitrate is not listed among detected contaminants in the 2025 report, which says little about local nutrient pollution. The relevant pressure is wastewater and runoff to the bay, for which no Berkeley-only load was found.",
                 "source": "EBMUD 2025 Annual Water Quality Report (no city nutrient load found)",
                 "sourceUrl": "https://ebmud.com/download_file/force/58148/685?AWQR-2025-WEB-2.pdf=",
                 "screenshot": null,
@@ -79,7 +79,7 @@ const JURISDICTIONS = {
                 "value": "62 gallons/person/day",
                 "year": 2025,
                 "target": "55 gallons/person/day",
-                "context": "Average of 12 monthly reports for EBMUD's whole service area of about 1.44 million people, not Oakland alone. It was 64.4 in 2022.",
+                "context": "Average of 12 monthly reports for EBMUD's whole service area of about 1.44 million people, not Berkeley alone. It was 64.4 in 2022. No Berkeley-only residential figure was found.",
                 "source": "California State Water Resources Control Board, urban water supplier supply and demand data",
                 "sourceUrl": "https://data.ca.gov/dataset/urws-conservation-supply-demand",
                 "screenshot": null,
@@ -90,51 +90,50 @@ const JURISDICTIONS = {
             },
             {
                 "name": "land conversion",
-                "level": 3,
+                "level": "NaN",
                 "indicator": "Average annual loss of tree canopy",
-                "value": "0.57% of canopy per year (about 275 acres lost 2014-2020)",
-                "year": 2020,
+                "value": "No city-level measurement available",
+                "year": null,
                 "target": "0.5% per year or less",
-                "context": "Canopy fell by about 275 acres to 7,819 acres (21.5% of land) while impervious surface grew by 1,296 acres. Losses were uneven: District 2 went from 15.9% to 13.1% canopy. This is the latest citywide canopy assessment published.",
-                "source": "City of Oakland Urban Forest Council District Summary, 2021",
-                "sourceUrl": "https://cao-94612.s3.amazonaws.com/documents/Oakland-Council-District-Summary-2022.pdf",
-                "screenshot": "img/city_oakland_land.png",
+                "context": "No Berkeley canopy change assessment was found. The city's urban forestry program maps current canopy and open street-tree planting sites to target low-canopy, lower-income and historically redlined areas, but publishes no change over time. Searched berkeleyca.gov urban forestry materials and USDA Forest Service urban canopy studies.",
+                "source": "City of Berkeley, Urban Forestry presentation to the Energy Commission, March 27, 2024 (no canopy change figure)",
+                "sourceUrl": "https://berkeleyca.gov/sites/default/files/legislative-body-meeting-attachments/2024-03-27_ECC_Item%207_Urban%20Forestry%20Presentation_LATE%20COMMUNICATION%20%28reduced%29.pdf",
+                "screenshot": null,
                 "actions": [
-                    "Help plant and care for trees, especially in low-canopy flatland neighborhoods",
-                    "Ask your councilmember to fund the Urban Forest Plan"
+                    "Request a free street tree through Berkeley 311",
+                    "Ask the city to publish a citywide canopy change assessment"
                 ]
             },
             {
                 "name": "biodiversity loss",
-                "level": 59,
-                "indicator": "Parkland as a share of city area (proxy for protected land)",
-                "value": "12.4% (4,157 acres)",
-                "year": 2026,
+                "level": "NaN",
+                "indicator": "Parkland or protected land as a share of city area",
+                "value": "No city-level measurement available",
+                "year": null,
                 "target": "30% protected",
-                "context": "This is a proxy: parkland includes developed parks and is not the same as land permanently protected for conservation, so true protected habitat is likely lower than this.",
-                "source": "Trust for Public Land, 2026 ParkScore Index, Oakland",
-                "sourceUrl": "https://parkserve.tpl.org/downloads/pdfs/Oakland_CA.pdf",
-                "screenshot": "img/city_oakland_biodiversity.png",
+                "context": "Berkeley is not in the Trust for Public Land ParkScore index used for Oakland, and no city publication giving total park or protected acreage as a share of city land was found. Large protected areas such as Tilden Regional Park lie mostly outside city limits.",
+                "source": "No city-level source identified",
+                "sourceUrl": "",
+                "screenshot": null,
                 "actions": [
-                    "Join creek and habitat restoration with Friends of Sausal Creek (sausalcreek.org)",
-                    "Volunteer with East Bay Regional Park District (ebparks.org)",
-                    "Support city parks through Oakland Parks and Recreation Foundation (oaklandparks.org)"
+                    "Join creek restoration with Friends of Five Creeks (fivecreeks.org)",
+                    "Volunteer with East Bay Regional Park District (ebparks.org)"
                 ]
             },
             {
                 "name": "air pollution",
-                "level": 35,
-                "indicator": "Annual mean PM2.5, average of three Oakland monitors",
-                "value": "6.8 µg/m³",
+                "level": 96,
+                "indicator": "Annual mean PM2.5 at the Berkeley Aquatic Park monitor",
+                "value": "9.8 µg/m³",
                 "year": 2024,
                 "target": "5 µg/m³ (WHO guideline)",
-                "context": "Annual means were 6.1 (Oakland), 6.4 (Oakland West) and 7.8 (Laney College, beside Interstate 880). A citywide average hides block-level hotspots near freeways, the port and industry.",
-                "source": "EPA AirData, Annual Summary by Monitor 2024",
+                "context": "Berkeley's only PM2.5 monitor sits at Aquatic Park beside Interstate 80, a near-road site that reads higher than most of the city: Oakland's three monitors averaged 6.8. The 9.8 figure is the mean of hourly readings, which EPA marks complete; the daily-sample annual statistic (9.8) is flagged incomplete.",
+                "source": "EPA AirData, Annual Summary by Monitor 2024 (site 06-001-0013)",
                 "sourceUrl": "https://aqs.epa.gov/aqsweb/airdata/annual_conc_by_monitor_2024.zip",
                 "screenshot": null,
                 "actions": [
-                    "Check Spare the Air alerts and avoid wood burning",
-                    "Support West Oakland Environmental Indicators Project (woeip.org)"
+                    "Check Spare the Air alerts and avoid wood burning (sparetheair.org)",
+                    "Use HEPA filtration in homes and schools near I-80"
                 ]
             },
             {
@@ -144,7 +143,7 @@ const JURISDICTIONS = {
                 "value": "No city-level measurement available",
                 "year": null,
                 "target": "No ozone-depleting emissions",
-                "context": "Ozone depletion is managed globally through the Montreal Protocol and no Oakland-scale inventory of ozone-depleting substances was found.",
+                "context": "Ozone depletion is managed globally through the Montreal Protocol and no Berkeley-scale inventory of ozone-depleting substances was found.",
                 "source": "No city-level source identified",
                 "sourceUrl": "",
                 "screenshot": null,
@@ -158,81 +157,64 @@ const JURISDICTIONS = {
                 "name": "food",
                 "level": 150,
                 "indicator": "Adults reporting food insecurity in the past 12 months (age-adjusted, modeled)",
-                "value": "20.1% of adults",
+                "value": "12.7% of adults",
                 "year": 2023,
                 "target": "5% or less",
-                "context": "CDC PLACES models this from survey data, so treat it as an estimate. Separately, the Census counts 33,224 of 193,936 Oakland households (17.1%) receiving CalFresh/SNAP in 2025.",
+                "context": "CDC PLACES models this from survey data (95% interval 11.1 to 14.3%), so treat it as an estimate. Separately, the Census counts 7,504 of 53,068 Berkeley households (14.1%) receiving CalFresh/SNAP in 2025.",
                 "source": "CDC PLACES: Local Data for Better Health, Place Data, 2025 release",
-                "sourceUrl": "https://data.cdc.gov/resource/eav7-hnsx.json?locationname=Oakland&stateabbr=CA&measureid=FOODINSECU",
+                "sourceUrl": "https://data.cdc.gov/resource/eav7-hnsx.json?locationname=Berkeley&stateabbr=CA&measureid=FOODINSECU",
                 "screenshot": null,
                 "actions": [
-                    "Volunteer with or donate to Alameda County Community Food Bank (accfb.org)",
-                    "If money is tight, ask the Food Bank about CalFresh enrollment help"
+                    "Volunteer with or donate to Berkeley Food Network (berkeleyfoodnetwork.org)",
+                    "If money is tight, ask Alameda County Community Food Bank about CalFresh help (accfb.org)"
                 ]
             },
             {
                 "name": "health",
-                "level": 1,
+                "level": -63,
                 "indicator": "Residents without health insurance",
-                "value": "5.0% uninsured",
+                "value": "1.8% uninsured",
                 "year": 2025,
                 "target": "5% or less",
-                "context": "22,107 of 438,828 civilian noninstitutionalized residents had no health insurance. Among adults aged 18-64 only, CDC PLACES models a higher 10.2% (2023).",
+                "context": "2,243 of 121,676 civilian noninstitutionalized residents had no coverage. Student health plans help keep the rate low.",
                 "source": "U.S. Census Bureau, American Community Survey 2025 1-year, table B27001",
-                "sourceUrl": "https://data.census.gov/table/ACSDT1Y2025.B27001?g=160XX00US0653000",
-                "screenshot": "img/city_oakland_health.png",
+                "sourceUrl": "https://data.census.gov/table/ACSDT1Y2025.B27001?g=160XX00US0606000",
+                "screenshot": "img/city_berkeley_health.png",
                 "actions": [
-                    "Check Medi-Cal or Covered California eligibility (coveredca.com)",
-                    "Help neighbors renew Medi-Cal coverage before deadlines"
+                    "Get free enrollment help for Covered California or Medi-Cal (coveredca.com)",
+                    "Support Berkeley's public health clinics through the city budget"
                 ]
             },
             {
                 "name": "education",
-                "level": 11,
+                "level": -3,
                 "indicator": "Adults 25+ with a high school diploma or equivalent",
-                "value": "84.5%",
+                "value": "97.7%",
                 "year": 2025,
                 "target": "95%",
-                "context": "288,112 of 340,958 adults have at least a high school diploma or GED, while 50.8% hold a bachelor's degree or higher. The gap between those two figures shows how uneven attainment is.",
-                "source": "U.S. Census Bureau, American Community Survey 2025 1-year, table B15003",
-                "sourceUrl": "https://data.census.gov/table/ACSDT1Y2025.B15003?g=160XX00US0653000",
-                "screenshot": "img/city_oakland_education.png",
+                "context": "73,837 of 75,575 adults 25 and older have at least a high school diploma. Graduate and professional degrees are common, reflecting the university.",
+                "source": "U.S. Census Bureau, American Community Survey 2025 1-year, table S1501",
+                "sourceUrl": "https://data.census.gov/table/ACSST1Y2025.S1501?g=160XX00US0606000",
+                "screenshot": "img/city_berkeley_education.png",
                 "actions": [
-                    "Support Oakland Promise college and career programs (oaklandpromise.org)",
-                    "Tutor or mentor through an Oakland public school"
+                    "Tutor or mentor with Berkeley Public Schools Fund programs (berkeleypublicschoolsfund.org)",
+                    "Support adult learners at Berkeley Adult School"
                 ]
             },
             {
                 "name": "income & work",
-                "level": 62,
+                "level": 134,
                 "indicator": "Residents below the federal poverty line",
-                "value": "13.0%",
+                "value": "18.7%",
                 "year": 2025,
                 "target": "8% or less",
-                "context": "56,631 of 436,624 residents are below poverty: 20.1% of Black, 15.0% of Asian, 12.2% of Hispanic or Latino and 7.6% of non-Hispanic white residents. Unemployment in the civilian labor force was 6.1% (15,035 of 247,634).",
-                "source": "U.S. Census Bureau, American Community Survey 2025 1-year, table B17001 (race tables B17001B/D/H/I; unemployment B23025)",
-                "sourceUrl": "https://data.census.gov/table/ACSDT1Y2025.B17001?g=160XX00US0653000",
-                "screenshot": "img/city_oakland_income.png",
+                "context": "20,559 of 109,704 residents are below poverty, but 14,335 of them are aged 18 to 24, mostly students. Excluding that age group, the rate is 7.3% (6,224 of 84,711). Unemployment in the civilian labor force was 5.7% (3,796 of 66,201).",
+                "source": "U.S. Census Bureau, American Community Survey 2025 1-year, table B17001 (unemployment B23025)",
+                "sourceUrl": "https://data.census.gov/table/ACSDT1Y2025.B17001?g=160XX00US0606000",
+                "screenshot": "img/city_berkeley_income.png",
                 "actions": [
-                    "Refer job seekers to training at Rising Sun Center for Opportunity (risingsunopp.org)",
-                    "Hire and buy from Oakland businesses that pay a living wage"
-                ]
-            },
-            {
-                "name": "housing",
-                "level": 52,
-                "indicator": "Renter households paying more than 30% of income on rent",
-                "value": "45.5% of renters",
-                "year": 2025,
-                "target": "30% or less",
-                "context": "50,370 of 110,699 renter households with a computable ratio are cost-burdened, and 25.1% pay half their income or more. The 2026 point-in-time count found 4,410 unhoused people (about 100 per 10,000 residents), down 19.6% from 2024.",
-                "source": "U.S. Census Bureau, American Community Survey 2025 1-year, table B25070; City of Oakland 2026 point-in-time count release",
-                "sourceUrl": "https://data.census.gov/table/ACSDT1Y2025.B25070?g=160XX00US0653000",
-                "screenshot": "img/city_oakland_housing.png",
-                "actions": [
-                    "Tenants can get legal help from Centro Legal de la Raza (centrolegal.org)",
-                    "Learn your protections through Oakland's Rent Adjustment Program",
-                    "Speak up for affordable and supportive housing at City Council"
+                    "Hire and buy from Berkeley businesses that pay a living wage",
+                    "Refer job seekers to training at Rising Sun Center for Opportunity (risingsunopp.org)"
                 ]
             },
             {
@@ -242,10 +224,10 @@ const JURISDICTIONS = {
                 "value": "100% (EBMUD met or surpassed every requirement)",
                 "year": 2025,
                 "target": "100%",
-                "context": "EBMUD reports its 2025 drinking water met or surpassed every state and federal public health requirement. None of 53 homes sampled for lead in 2024 exceeded the action level. This covers the utility system, not older plumbing inside individual buildings.",
+                "context": "EBMUD, which serves Berkeley, reports its 2025 drinking water met or surpassed every state and federal public health requirement. None of 53 homes sampled for lead in 2024 exceeded the action level. This covers the utility system, not older plumbing inside individual buildings.",
                 "source": "EBMUD 2025 Annual Water Quality Report",
                 "sourceUrl": "https://ebmud.com/download_file/force/58148/685?AWQR-2025-WEB-2.pdf=",
-                "screenshot": "img/city_oakland_water.png",
+                "screenshot": "img/city_berkeley_water.png",
                 "actions": [
                     "If your home was built before 1986, check for lead plumbing (ebmud.com/lead)",
                     "Run cold water before drinking after it has sat in old pipes"
@@ -253,80 +235,97 @@ const JURISDICTIONS = {
             },
             {
                 "name": "energy",
-                "level": 4,
-                "indicator": "Renewable and zero-carbon share of the default community electricity supply",
-                "value": "96% (Ava Bright Choice)",
-                "year": 2024,
+                "level": 0,
+                "indicator": "Renewable and zero-carbon share of community electricity (weighted by Ava enrollment)",
+                "value": "About 99.5% (88% of accounts on 100% renewable)",
+                "year": 2025,
                 "target": "100% clean power",
-                "context": "Ava Bright Choice was 62% RPS-eligible renewables, 34% large hydro and 4% unspecified power in 2024. This measures cleanliness, not affordability: no current city energy-burden figure was retrieved, and CDC PLACES models 9.4% of adults facing a utility shut-off threat (2023).",
-                "source": "California Energy Commission, 2024 Power Content Label, Ava Community Energy",
-                "sourceUrl": "https://www.energy.ca.gov/filebrowser/download/9427",
-                "screenshot": "img/city_oakland_energy.png",
+                "context": "Berkeley made Ava's Renewable 100 (100% wind and solar) the default in 2022. As of February 2025, 88% of 54,338 accounts were on Renewable 100 and 12% on Bright Choice (96% renewable and zero-carbon in 2024), so the weighted share is about 99.5%. Weighting is by accounts, not kWh. Only 41% of CARE low-income households are on Renewable 100, and this does not measure affordability.",
+                "source": "City of Berkeley, Climate Action Plan and Resilience Update, April 15, 2025 (p. 11); CEC 2024 Power Content Label, Ava",
+                "sourceUrl": "https://berkeleyca.gov/sites/default/files/documents/2025-04-15%20Item%2023%20Climate%20Action%20Plan%20and%20Resilience%20Update_0.pdf",
+                "screenshot": "img/city_berkeley_energy.png",
                 "actions": [
-                    "Opt up to Ava's Renewable 100 plan (avaenergy.org)",
+                    "Stay on or switch to Ava's Renewable 100 plan (avaenergy.org)",
                     "Get home electrification and efficiency help from BayREN (bayren.org)",
                     "If you struggle with bills, ask your utility about CARE or FERA discounts"
                 ]
             },
             {
                 "name": "networks",
-                "level": 79,
+                "level": 40,
                 "indicator": "Households with wired broadband (cable, fiber or DSL)",
-                "value": "79.2%",
+                "value": "87.0%",
                 "year": 2025,
                 "target": "95%",
-                "context": "153,665 of 193,936 households have wired broadband. 94.2% have broadband of some type, so many households rely on cellular or satellite service alone.",
+                "context": "46,187 of 53,068 households have cable, fiber or DSL service. 95.8% have some internet subscription, including cellular-only plans.",
                 "source": "U.S. Census Bureau, American Community Survey 2025 1-year, table B28002",
-                "sourceUrl": "https://data.census.gov/table/ACSDT1Y2025.B28002?g=160XX00US0653000",
-                "screenshot": "img/city_oakland_networks.png",
+                "sourceUrl": "https://data.census.gov/table/ACSDT1Y2025.B28002?g=160XX00US0606000",
+                "screenshot": "img/city_berkeley_networks.png",
                 "actions": [
-                    "Support digital access work through #OaklandUndivided (oaklandundivided.org)",
-                    "Ask providers about low-income internet plans"
+                    "Help neighbors sign up for low-cost internet plans",
+                    "Use free internet and devices at Berkeley Public Library"
+                ]
+            },
+            {
+                "name": "housing",
+                "level": 106,
+                "indicator": "Renter households paying more than 30% of income on rent",
+                "value": "61.7% of renters",
+                "year": 2025,
+                "target": "30% or less",
+                "context": "17,402 of 28,202 renter households with a computable ratio are cost-burdened, and 40.2% pay half their income or more. Student households with little reported income inflate this figure.",
+                "source": "U.S. Census Bureau, American Community Survey 2025 1-year, table B25070",
+                "sourceUrl": "https://data.census.gov/table/ACSDT1Y2025.B25070?g=160XX00US0606000",
+                "screenshot": "img/city_berkeley_housing.png",
+                "actions": [
+                    "Learn your protections through the Berkeley Rent Stabilization Board (rentboard.berkeleyca.gov)",
+                    "Tenants can get legal help from East Bay Community Law Center (ebclc.org)",
+                    "Speak up for affordable housing at City Council"
                 ]
             },
             {
                 "name": "gender equality",
-                "level": -1,
+                "level": -8,
                 "indicator": "Female-to-male median earnings, full-time year-round workers",
-                "value": "95.2% ($80,291 vs $84,358)",
+                "value": "96.9% ($97,829 vs $100,915)",
                 "year": 2025,
                 "target": "95%",
-                "context": "Median earnings for women working full-time year-round are 95.2% of men's. This single-year estimate has sampling error and does not capture differences by race, occupation or unpaid care work.",
+                "context": "Women working full-time year-round earned 96.9 cents per dollar earned by men. Across all workers, including part-time, the medians are $37,508 for women and $52,358 for men.",
                 "source": "U.S. Census Bureau, American Community Survey 2025 1-year, table B20017",
-                "sourceUrl": "https://data.census.gov/table/ACSDT1Y2025.B20017?g=160XX00US0653000",
-                "screenshot": "img/city_oakland_gender.png",
+                "sourceUrl": "https://data.census.gov/table/ACSDT1Y2025.B20017?g=160XX00US0606000",
+                "screenshot": "img/city_berkeley_gender.png",
                 "actions": [
-                    "Share pay ranges openly; California requires employers to provide them on request",
-                    "Report pay discrimination to the California Labor Commissioner"
+                    "Support pay transparency and fair scheduling at local employers",
+                    "Back affordable child care in Berkeley"
                 ]
             },
             {
                 "name": "social equity",
-                "level": 81,
+                "level": 101,
                 "indicator": "Household income Gini index",
-                "value": "0.521",
+                "value": "0.551",
                 "year": 2025,
                 "target": "0.40 or less",
-                "context": "Oakland is more unequal than Alameda County (0.488). Median household income was $146,857 for non-Hispanic white households, $92,288 for Hispanic or Latino, $87,087 for Asian and $62,653 for Black households.",
-                "source": "U.S. Census Bureau, American Community Survey 2025 1-year, table B19083 (income by race: B19013B/D/H/I)",
-                "sourceUrl": "https://data.census.gov/table/ACSDT1Y2025.B19083?g=160XX00US0653000",
-                "screenshot": "img/city_oakland_equity.png",
+                "context": "Berkeley's Gini of 0.551 (margin ±0.025) is well above the 0.40 alert level. Student households with low reported incomes push this up.",
+                "source": "U.S. Census Bureau, American Community Survey 2025 1-year, table B19083",
+                "sourceUrl": "https://data.census.gov/table/ACSDT1Y2025.B19083?g=160XX00US0606000",
+                "screenshot": "img/city_berkeley_equity.png",
                 "actions": [
-                    "Give to or join community funds such as East Bay Community Foundation (ebcf.org)",
-                    "Take part in city budget hearings and push for equity-focused spending"
+                    "Follow the City of Berkeley's equity work at City Council",
+                    "Support permanently affordable co-op housing through the Bay Area Community Land Trust"
                 ]
             },
             {
                 "name": "political voice",
-                "level": 4,
+                "level": -33,
                 "indicator": "Registered-voter turnout, November 2024 general election",
-                "value": "68.7%",
+                "value": "79.8%",
                 "year": 2024,
                 "target": "70%",
-                "context": "173,416 of 252,413 registered Oakland voters cast ballots, measured on the citywide Measure NN contest. This is a share of registered voters, not of all eligible residents.",
-                "source": "Alameda County Registrar of Voters, Statement of Vote, November 5, 2024 (p. 1732)",
+                "context": "59,268 of 74,293 registered Berkeley voters cast ballots, measured on the citywide Mayor contest. This is a share of registered voters, not of all eligible residents.",
+                "source": "Alameda County Registrar of Voters, Statement of Vote, November 5, 2024 (p. 816)",
                 "sourceUrl": "https://acvote.alamedacountyca.gov/acvote-assets/02_election_information/SOV/20241105/Statement%20of%20Vote%20-%20General%20Election.pdf",
-                "screenshot": "img/city_oakland_voice.png",
+                "screenshot": "img/city_berkeley_voice.png",
                 "actions": [
                     "Register or update your registration (acvote.alamedacountyca.gov)",
                     "Volunteer as a poll worker"
@@ -334,18 +333,18 @@ const JURISDICTIONS = {
             },
             {
                 "name": "peace & justice",
-                "level": 150,
+                "level": 58,
                 "indicator": "Violent crimes reported per 1,000 residents",
-                "value": "14.9 per 1,000 (6,554 offenses)",
+                "value": "6.3 per 1,000 (770 offenses)",
                 "year": 2025,
                 "target": "4.0 per 1,000 or less",
-                "context": "Reported violent crime fell 21.8% from 8,376 offenses in 2024, and homicides fell from 81 to 55, but the total remains above 2019 (5,520). Counts cover the Oakland Police Department; rate uses the 2025 ACS population of 440,830.",
+                "context": "Counts cover the Berkeley Police Department; the rate uses the 2025 ACS population of 121,919. UC Berkeley Police reported a further 53 violent crimes on campus (6.8 per 1,000 combined). Robberies fell from 219 to 152 but aggravated assaults rose from 470 to 536 since 2024.",
                 "source": "California DOJ OpenJustice, Crimes and Clearances 1985-2025",
                 "sourceUrl": "https://data-openjustice.doj.ca.gov/sites/default/files/dataset/2026-07/Crimes_and_Clearances_with_Arson-1985-2025.csv",
                 "screenshot": null,
                 "actions": [
-                    "Support violence-intervention work by Youth ALIVE! (youthalive.org)",
-                    "Follow and comment on Oakland Department of Violence Prevention funding"
+                    "Follow the Berkeley Police Accountability Board",
+                    "Learn about Berkeley's Specialized Care Unit for mental health crisis response"
                 ]
             }
         ]
